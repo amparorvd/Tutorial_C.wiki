@@ -1,4 +1,4 @@
-Welcome to the Tutorial_C wiki!
+* Welcome to the Tutorial_C wiki!
 
 Learning by doing:
 
